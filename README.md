@@ -304,6 +304,7 @@ Curated collection of blockchain &amp; cryptocurrency links.
 
 # Trading Tools
 * [Quadency](https://quadency.com) - Crypto trading and real-time portfolio analytics.
+* [WizzCrypto](https://wizzcrypto.com) - Cross-venue perpetual-futures analytics: liquidation maps, funding-rate matrix, and MEV checker.
 
 # For Developers
 ## API
